@@ -1,4 +1,4 @@
-# Twitter-UI-Customizer
+# kintai-paccho
 
 白って200色あんねん
 
