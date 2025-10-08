@@ -1,4 +1,4 @@
-# kintai-paccho
+# terraform-on-aws
 
 白って200色あんねん
 
