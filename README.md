@@ -1,4 +1,4 @@
-# terraform-on-aws
+# KanColleViewer
 
 白って200色あんねん
 
