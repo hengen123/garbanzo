@@ -1,4 +1,4 @@
-# KanColleViewer
+# fantastice
 
 白って200色あんねん
 
