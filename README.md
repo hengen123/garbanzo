@@ -1,4 +1,4 @@
-# dashboarde
+# miniature
 
 白って200色あんねん
 
